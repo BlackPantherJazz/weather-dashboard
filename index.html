@@ -1,12 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Weather Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+    <div class="app-container">
+
+    <!-- Header -->
+    <header>
+        <h1 class="app-title">Weather Dashboard</h1>
+        <div class="clock" id="clock">00:00:00</div>
+    </header>
+
+    <!-- Search -->
+    <section class="search-section">
+        <div class="search-bar">
+            <input 
+            type="text"
+            id="search-input"
+            placeholder="Search any City..."
+            />
+            <button id="search-btn">Search</button>
+        </div>
+        <div class="recent-searches" id="recent-searches"></div>
+    </section>
+
+    <!-- Current Weather -->
+    <section class="current-weather" id="current-weather">
+        <div class="weather-main">
+            <h2 class="city-name" id="city-name">Your City</h2>
+            <p class="date" id="date"></p>
+            <div class="temp" id="temp">--°</div>
+            <p class="description" id="description">--</p>
+        </div>
+        <div class="weather-details">
+            <div class="detail-card">
+                <span class="detail-label">Humidity</span>
+                <span class="detail-value" id="humidity">--%</span>
+            </div>
+
+        </div>
+    </section>
+
+    </div>
     <script src="app.js"></script>
 </body>
+
 </html>
